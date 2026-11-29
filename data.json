@@ -1,17 +1,7 @@
 {
   "title": "My silly day",
-  "date": "2026-11-26",
-  "generated_at": "2026-11-26T06:30:00+05:45",
-  "events": [
-    {"title": "AIESEC OGX sync", "start": "09:00", "end": "10:00", "type": "work", "link": "https://meet.google.com/"},
-    {"title": "Lecture: Ch-3", "start": "11:30", "end": "13:00", "type": "personal"},
-    {"title": "Partner call", "start": "15:00", "end": "15:45", "type": "work"},
-    {"title": "Gym", "start": "18:30", "end": "19:30", "type": "personal"}
-  ],
-  "todos": [
-    {"title": "Send follow-up to partners", "done": false, "type": "work"},
-    {"title": "Finish scholar application", "done": false, "type": "personal"},
-    {"title": "Review LC meeting notes", "done": true, "type": "work"},
-    {"title": "Buy groceries", "done": false, "type": "personal"}
-  ]
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T22:52:23.266489+05:45",
+  "events": [],
+  "todos": []
 }
