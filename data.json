@@ -1,7 +1,14 @@
 {
   "title": "My silly day",
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T12:31:31.226498+05:45",
-  "events": [],
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T01:44:31.532825+05:45",
+  "events": [
+    {
+      "title": "IR CALL - KB (Ichika Okamoto)",
+      "type": "work",
+      "start": "16:00",
+      "end": "17:00"
+    }
+  ],
   "todos": []
 }
