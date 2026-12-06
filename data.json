@@ -1,7 +1,14 @@
 {
   "title": "My silly day",
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T18:42:11.635504+05:45",
-  "events": [],
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T02:56:13.339926+05:45",
+  "events": [
+    {
+      "title": "Interview Ting ting  (Stella Young)",
+      "type": "work",
+      "start": "19:30",
+      "end": "20:30"
+    }
+  ],
   "todos": []
 }
