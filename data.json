@@ -1,7 +1,14 @@
 {
   "title": "My silly day",
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T22:26:21.180059+05:45",
-  "events": [],
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T02:41:51.775983+05:45",
+  "events": [
+    {
+      "title": "Interview Rohan  (ROHAN PAWAR)",
+      "type": "work",
+      "start": "20:30",
+      "end": "21:30"
+    }
+  ],
   "todos": []
 }
