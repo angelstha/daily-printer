@@ -1,8 +1,14 @@
 {
   "title": "My silly day",
   "date": "2026-12-20",
-  "generated_at": "2026-12-20T05:29:57.201249+05:45",
+  "generated_at": "2026-12-20T09:43:06.490873+05:45",
   "events": [
+    {
+      "title": "Interview Mahnoor  (Mahnoor Anwar)",
+      "type": "work",
+      "start": "19:30",
+      "end": "20:30"
+    },
     {
       "title": "EP Rohan Interview (ROHAN PAWAR)",
       "type": "work",
@@ -11,12 +17,6 @@
     },
     {
       "title": "EP Interview Mahnoor",
-      "type": "work",
-      "start": "19:30",
-      "end": "20:30"
-    },
-    {
-      "title": "Interview Mahnoor  (Mahnoor Anwar)",
       "type": "work",
       "start": "19:30",
       "end": "20:30"
