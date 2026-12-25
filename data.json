@@ -1,32 +1,7 @@
 {
   "title": "My silly day",
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T18:58:39.835480+05:45",
-  "events": [
-    {
-      "title": "EP Swikriti - IPS(Incoming Preparation Seminar)",
-      "type": "work",
-      "start": "22:30",
-      "end": "23:30"
-    },
-    {
-      "title": "EP Interview Rishija",
-      "type": "work",
-      "start": "20:00",
-      "end": "21:00"
-    },
-    {
-      "title": "First Notion Event",
-      "type": "work",
-      "start": "09:00",
-      "end": "11:00"
-    },
-    {
-      "title": "EP Rohan Arrival",
-      "type": "work",
-      "start": "16:00",
-      "end": "17:00"
-    }
-  ],
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T01:22:00.955742+05:45",
+  "events": [],
   "todos": []
 }
